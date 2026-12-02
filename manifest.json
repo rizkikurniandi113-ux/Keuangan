@@ -1,13 +1,13 @@
 {
-  "name": "Keuangan Terpadu",
-  "short_name": "Keuangan",
-  "description": "Dashboard keuangan pribadi: gaji PNS, trading, dan bisnis",
+  "name": "Pundi",
+  "short_name": "Pundi",
+  "description": "Pundi-pundi keuangan, tercatat rapi. Gaji, trading, dan bisnis dalam satu aplikasi.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0f172a",
-  "theme_color": "#0f172a",
+  "background_color": "#1E1B4B",
+  "theme_color": "#1E1B4B",
   "lang": "id",
   "icons": [
     {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
